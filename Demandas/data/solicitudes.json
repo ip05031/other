@@ -1,0 +1,24 @@
+[
+    {
+        "id": "REQ-20250918-0001",
+        "title": "Demanda Interna 804105: Apoyo con revisión temas de portal",
+        "requestType": "Historia de Usuario",
+        "description": "Yo como PO de omnipersonas requiero que se brinde apoyo en la revisión y estabilización del ambiente QA de portal para poder llevar a cabo la certificación de la versión 4.4.X",
+        "acceptanceCriteria": "Se requiere mantener el ambiente de QA de portal estable",
+        "createdAt": "2025-09-18T14:46:37-06:00",
+        "assignedTo": "Jennifer Stefany Bonilla Reyes",
+        "squad": "Administración TI\\OmniPersonas Disponibilidad y Vulnerabilidad",
+        "status": "open"
+    },
+    {
+        "id": "REQ-20250918-0002",
+        "title": "DFADFAD",
+        "requestType": "FADSFASDF",
+        "description": "ADFASDF",
+        "acceptanceCriteria": "SADFASD",
+        "createdAt": "2025-09-18T14:46:51-06:00",
+        "assignedTo": "ASDFASD",
+        "squad": "ADFADSFD",
+        "status": "open"
+    }
+]
